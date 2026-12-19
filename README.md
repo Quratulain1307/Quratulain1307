@@ -5,7 +5,7 @@
 ## About Me
 I am a BS Digital Forensics and Cyber Security student interested in digital investigations, cybercrime analysis, and incident response.
 
-- Certified Computer Forensics Analyst (CCFS).
+- Certified Computer Forensics Analyst (CCFA).
 - Interested in Digital Forensics and Cybercrime Investigation.
 - Currently improving my technical and practical skills.
 - Working towards developing real-world forensic investigation projects.
